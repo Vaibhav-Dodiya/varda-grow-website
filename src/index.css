@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Inter", system-ui, sans-serif;
+  --color-kraft-beige: #F5F0E6;
+  --color-forest-green: #274E13;
+  --color-forest-green-hover: #1b360d;
+  --color-soil-brown: #3E2723;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    background-color: var(--color-kraft-beige);
+    color: var(--color-soil-brown);
+    font-family: var(--font-sans);
+  }
+}
+
+/* Custom CSS utilities and keyframes for animations */
+.font-serif-title {
+  font-family: 'Playfair Display', Georgia, serif;
+}
+
+.bg-kraft-darker {
+  background-color: #ECE6D9;
+}
+
+.text-body-gray {
+  color: #5D4037; /* Warm dark greyish-brown for earthy feel */
+}
+
+/* Subtle micro-animations */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in-up {
+  animation: fadeInUp 0.6s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animation-delay-100 {
+  animation-delay: 100ms;
+}
+
+.animation-delay-200 {
+  animation-delay: 200ms;
+}
+
+.animation-delay-300 {
+  animation-delay: 300ms;
+}
+
