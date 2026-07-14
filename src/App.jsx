@@ -231,32 +231,46 @@ function App() {
                 </div>
               </div>
 
-              {/* Action Buttons */}
-              <div className="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
-                <a 
-                  href="https://www.amazon.in" 
-                  target="_blank" 
-                  rel="noopener noreferrer"
-                  className="w-full sm:w-auto bg-[#274E13] hover:bg-[#1b360d] text-[#F5F0E6] py-4 px-8 rounded-xl font-bold shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-0.5 flex items-center justify-center gap-2 group text-center cursor-pointer"
-                >
-                  <ShoppingBag size={20} />
-                  <span>Buy on Amazon</span>
-                  <ArrowRight size={16} className="group-hover:translate-x-1 transition-transform" />
-                </a>
-                
-                <a 
-                  href="https://wa.me/919876543210?text=Hi!%20I'd%20like%20to%20order%20Varda%20Grow%20organic%20manure%20directly."
-                  target="_blank" 
-                  rel="noopener noreferrer"
-                  className="w-full sm:w-auto border-2 border-[#274E13] text-[#274E13] hover:bg-[#274E13] hover:text-[#F5F0E6] py-4 px-8 rounded-xl font-bold transition-all duration-300 flex items-center justify-center gap-2 cursor-pointer"
-                >
-                  <svg className="w-5 h-5 fill-current" viewBox="0 0 24 24">
-                    <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.514 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.724-1.455L0 24zm6.59-4.846c1.6.95 3.18 1.449 4.825 1.451 5.436 0 9.86-4.37 9.864-9.799.002-2.63-1.023-5.101-2.885-6.965C16.528 2.016 14.062.99 11.457.99c-5.43 0-9.853 4.37-9.858 9.8.001 1.95.507 3.82 1.48 5.512L1.93 21.625l5.52-1.442z" />
-                  </svg>
-                  <span>Order Direct (WhatsApp)</span>
-                </a>
-              </div>
+            <div 
+            id="buy-options"
+            className="flex flex-col items-center lg:items-start gap-4">
+  {/* Amazon */}
+  <a
+    href="https://www.amazon.in/gp/product/B0H67NNR71/ref=cx_skuctr_share_ls_srb?smid=AQAVR923NGLZK&tag=ShopReferral_af19de12-4941-4bdb-a94b-d4a6bcde4c9d"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="w-full sm:w-80 bg-[#FF9900] hover:bg-[#E68A00] text-white py-4 px-8 rounded-xl font-bold shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-0.5 flex items-center justify-center gap-2 group"
+  >
+    <ShoppingBag size={20} />
+    <span>Buy on Amazon</span>
+    <ArrowRight size={16} className="group-hover:translate-x-1 transition-transform" />
+  </a>
 
+  {/* Flipkart */}
+  <a
+    href="https://www.flipkart.com/varda-grow-pure-organic-cow-dung-manure/p/itm4cfcf51c6a8cf?pid=SMNHZM4ZGQQCZPWS&_refId=&_appId=CL"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="w-full sm:w-80 bg-[#2874F0] hover:bg-[#1E5FD8] text-white py-4 px-8 rounded-xl font-bold shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-0.5 flex items-center justify-center gap-2 group"
+  >
+    <ShoppingBag size={20} />
+    <span>Buy on Flipkart</span>
+    <ArrowRight size={16} className="group-hover:translate-x-1 transition-transform" />
+  </a>
+
+  {/* Shopsy */}
+  <a
+    href="https://www.shopsy.in/varda-grow-pure-organic-manure/p/itm659c8dd68642b?pid=QZMHZNECXMFKGZGY"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="w-full sm:w-80 bg-[#6A1B9A] hover:bg-[#5A1485] text-white py-4 px-8 rounded-xl font-bold shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-0.5 flex items-center justify-center gap-2 group"
+  >
+    <ShoppingBag size={20} />
+    <span>Buy on Shopsy</span>
+    <ArrowRight size={16} className="group-hover:translate-x-1 transition-transform" />
+  </a>
+  
+</div>
               {/* Security/Trust Footer */}
               <div className="flex items-center justify-center lg:justify-start gap-6 text-xs text-body-gray/80 font-medium">
                 <span className="flex items-center gap-1">✓ Secure Checkout</span>
@@ -270,7 +284,7 @@ function App() {
       </header>
 
       {/* PRODUCT SHOP ZONE */}
-      <section id="shop" className="py-20 bg-white border-y border-[#E5DFD3]">
+      <section id="shop" className="scroll-mt-40 py-20 bg-white border-y border-[#E5DFD3]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           
           <div className="text-center max-w-3xl mx-auto mb-16 space-y-4">
@@ -441,30 +455,20 @@ function App() {
               </div>
 
               {/* Buying Buttons (Large and high conversion) */}
-              <div className="space-y-4 pt-4">
-                <a 
-                  href="https://www.amazon.in" 
-                  target="_blank" 
-                  rel="noopener noreferrer"
-                  className="w-full bg-[#274E13] hover:bg-[#1b360d] text-[#F5F0E6] py-4 px-8 rounded-xl font-bold shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-0.5 flex items-center justify-center gap-2 cursor-pointer text-base"
-                >
-                  <ShoppingBag size={20} className="fill-current" />
-                  <span>Buy Securely on Amazon</span>
-                </a>
-                
-                <a 
-                  href="https://wa.me/919876543210?text=Hi!%20I'd%20like%20to%20order%20the%201KG%20Varda%20Grow%20Manure%20directly.%20I%20am%20located%20in%20Indore."
-                  target="_blank" 
-                  rel="noopener noreferrer"
-                  className="w-full border-2 border-[#274E13] text-[#274E13] hover:bg-[#274E13] hover:text-[#F5F0E6] py-4 px-8 rounded-xl font-bold transition-all duration-300 flex items-center justify-center gap-2 cursor-pointer text-base"
-                >
-                  <svg className="w-5 h-5 fill-current" viewBox="0 0 24 24">
-                    <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.514 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.724-1.455L0 24zm6.59-4.846c1.6.95 3.18 1.449 4.825 1.451 5.436 0 9.86-4.37 9.864-9.799.002-2.63-1.023-5.101-2.885-6.965C16.528 2.016 14.062.99 11.457.99c-5.43 0-9.853 4.37-9.858 9.8.001 1.95.507 3.82 1.48 5.512L1.93 21.625l5.52-1.442z" />
-                  </svg>
-                  <span>Order via WhatsApp (Indore Only)</span>
-                </a>
-              </div>
-
+            {/* Buy Now Button */}
+<div className="pt-4">
+  <button
+    onClick={() => scrollToSection('buy-options')}
+    className="w-full bg-[#274E13] hover:bg-[#1b360d] text-[#F5F0E6] py-4 px-8 rounded-xl font-bold shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-0.5 flex items-center justify-center gap-2 cursor-pointer text-base"
+  >
+    <ShoppingBag size={20} />
+    <span>Buy Now</span>
+    <ArrowRight
+      size={18}
+      className="transition-transform group-hover:translate-x-1"
+    />
+  </button>
+</div>
               {/* Trust badge */}
               <div className="bg-[#274E13]/5 border border-[#274E13]/25 rounded-xl p-4 text-center text-xs text-body-gray font-medium flex items-center justify-center gap-3">
                 <span className="text-xl">🌳</span>
@@ -558,109 +562,6 @@ function App() {
           </div>
         </div>
       </section>
-
-      {/* THE PLANT CLINIC */}
-      <section id="clinic" className="py-20 bg-kraft-darker relative overflow-hidden">
-        {/* Decorative elements */}
-        <div className="absolute top-10 left-10 text-[#274E13]/5 select-none pointer-events-none text-9xl font-serif">वरदा</div>
-        
-        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-          
-          <div className="text-center max-w-3xl mx-auto mb-12 space-y-4">
-            <span className="text-[#274E13] font-bold text-xs uppercase tracking-widest block">Custom Plant Care</span>
-            <h2 className="font-serif-title text-3xl md:text-4xl font-bold">Tailor-Made Nutrition for Your Plants</h2>
-            <p className="text-sm md:text-base text-body-gray max-w-lg mx-auto">
-              Tell us what's wrong, and we'll mix the perfect remedy using Neem Khali, Sarso Khali, and aged manure.
-            </p>
-            <div className="h-1 w-20 bg-[#274E13] mx-auto rounded"></div>
-          </div>
-
-          {/* Form Card */}
-          <div className="bg-white border border-[#E5DFD3] rounded-2xl shadow-xl p-8 md:p-12">
-            <form onSubmit={handleClinicSubmit} className="space-y-6">
-              
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                {/* Name */}
-                <div className="space-y-2">
-                  <label htmlFor="name" className="block text-sm font-bold text-[#3E2723]">Your Name</label>
-                  <input 
-                    type="text" 
-                    id="name" 
-                    value={clinicName} 
-                    onChange={(e) => setClinicName(e.target.value)}
-                    placeholder="Enter your name" 
-                    className="w-full px-4 py-3 bg-[#F5F0E6]/30 border border-[#E5DFD3] rounded-xl focus:outline-none focus:ring-2 focus:ring-[#274E13] focus:border-transparent transition text-sm"
-                    required
-                  />
-                </div>
-                
-                {/* WhatsApp Number */}
-                <div className="space-y-2">
-                  <label htmlFor="whatsapp" className="block text-sm font-bold text-[#3E2723]">WhatsApp Number</label>
-                  <input 
-                    type="tel" 
-                    id="whatsapp" 
-                    value={clinicPhone} 
-                    onChange={(e) => setClinicPhone(e.target.value)}
-                    placeholder="e.g. 9876543210" 
-                    className="w-full px-4 py-3 bg-[#F5F0E6]/30 border border-[#E5DFD3] rounded-xl focus:outline-none focus:ring-2 focus:ring-[#274E13] focus:border-transparent transition text-sm"
-                    required
-                  />
-                </div>
-              </div>
-
-              {/* Plant Type Dropdown */}
-              <div className="space-y-2">
-                <label htmlFor="plant-type" className="block text-sm font-bold text-[#3E2723]">Which Plant Needs Help?</label>
-                <select 
-                  id="plant-type" 
-                  value={clinicPlantType} 
-                  onChange={(e) => setClinicPlantType(e.target.value)}
-                  className="w-full px-4 py-3 bg-[#F5F0E6]/30 border border-[#E5DFD3] rounded-xl focus:outline-none focus:ring-2 focus:ring-[#274E13] focus:border-transparent transition text-sm"
-                >
-                  <option value="Indoor Foliage">Indoor Foliage (Monsteras, Snake Plants, Rubber Trees)</option>
-                  <option value="Flowering Plants">Flowering Plants (Roses, Hibiscus, Mogra)</option>
-                  <option value="Succulents & Cacti">Succulents & Cacti</option>
-                  <option value="Veggies & Herbs">Kitchen Garden (Chillies, Tomatoes, Coriander)</option>
-                  <option value="Money Plant">Money Plant / Golden Pothos</option>
-                  <option value="Other">Other / Not Sure</option>
-                </select>
-              </div>
-
-              {/* Problem Description */}
-              <div className="space-y-2">
-                <label htmlFor="problem" className="block text-sm font-bold text-[#3E2723]">Describe the Problem</label>
-                <textarea 
-                  id="problem" 
-                  rows="4" 
-                  value={clinicProblem} 
-                  onChange={(e) => setClinicProblem(e.target.value)}
-                  placeholder="Tell us what you see. Are the leaves turning yellow? Tips burning? Slow growth? Drooping?"
-                  className="w-full px-4 py-3 bg-[#F5F0E6]/30 border border-[#E5DFD3] rounded-xl focus:outline-none focus:ring-2 focus:ring-[#274E13] focus:border-transparent transition text-sm resize-none"
-                  required
-                ></textarea>
-              </div>
-
-              {/* Submit Button */}
-              <button 
-                type="submit" 
-                className="w-full bg-[#274E13] hover:bg-[#1b360d] text-[#F5F0E6] py-4 rounded-xl font-bold shadow-lg hover:shadow-xl transition-all duration-300 flex items-center justify-center gap-2 cursor-pointer text-base"
-              >
-                <Send size={18} />
-                <span>Send to Founder</span>
-              </button>
-
-              <p className="text-center text-xs text-body-gray/80 font-medium pt-2">
-                ⚡ Submit redirects to WhatsApp to finalize your custom organic soil prescription with our farm doctors.
-              </p>
-
-            </form>
-          </div>
-
-        </div>
-      </section>
-
-
 
       {/* FAQ ACCORDION */}
       <section id="faq" className="py-20 bg-[#F5F0E6] border-t border-[#E5DFD3]">
