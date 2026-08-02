@@ -94,7 +94,7 @@ function App() {
       {/* Top Banner (Earthy promo) */}
       <div className="bg-[#274E13] text-[#F5F0E6] text-xs py-2 px-4 text-center font-medium tracking-wide flex items-center justify-center gap-2">
         <Sparkle size={12} className="text-[#F5F0E6] animate-pulse" />
-        <span>Indore Pride: Cured for 36 months on our farm in Betma. Zero Odor guaranteed!</span>
+        <span>Indore Pride: Cured for 36 months on our farm in Betma.</span>
       </div>
 
       {/* NAVBAR */}
@@ -170,14 +170,14 @@ function App() {
             <div className="order-2 lg:order-1 flex flex-col items-center animate-fade-in-up">
               <div className="relative group max-w-md w-full">
                 {/* Premium glowing background behind image */}
-                <div className="absolute -inset-1.5 bg-gradient-to-tr from-[#274E13] to-[#F5F0E6] rounded-2xl blur opacity-25 group-hover:opacity-45 transition duration-1000 group-hover:duration-200"></div>
+                <div className="absolute -inset-1.5 bg-gradient-to-tr from-[#274E13] to-[#F5F0E6] rounded-2xl blur opacity-15 group-hover:opacity-45 transition duration-1000 group-hover:duration-200"></div>
                 
-                <div className="relative overflow-hidden rounded-2xl bg-white border border-[#E5DFD3] shadow-2xl p-4 transition-transform duration-500 hover:scale-[1.02]">
+<div className="relative overflow-hidden rounded-2xl shadow-2xl transition-transform duration-500 hover:scale-[1.01]">                
                   <img 
-                    src={heroProductImg} 
-                    alt="Varda Grow Kraft standup pouch standing next to a healthy, green money plant" 
-                    className="w-full h-auto object-cover rounded-xl"
-                  />
+                  src="/Varda1.jpeg" 
+                    alt="Varda Grow Pure Organic Manure" 
+                   className="w-full h-auto rounded-2xl object-cover"
+                />
                   
                   {/* Organic Badge floating on image */}
                   <span className="absolute top-8 left-8 bg-[#274E13] text-[#F5F0E6] text-xs font-bold tracking-wider uppercase px-3 py-1.5 rounded-full shadow-md flex items-center gap-1">
@@ -231,18 +231,23 @@ function App() {
                 </div>
               </div>
 
-            <div 
-            id="buy-options"
-            className="flex flex-col items-center lg:items-start gap-4">
+       <div id="buy-options" className="flex flex-col items-center lg:items-start gap-4">
   {/* Amazon */}
   <a
     href="https://www.amazon.in/gp/product/B0H67NNR71/ref=cx_skuctr_share_ls_srb?smid=AQAVR923NGLZK&tag=ShopReferral_af19de12-4941-4bdb-a94b-d4a6bcde4c9d"
     target="_blank"
     rel="noopener noreferrer"
-    className="w-full sm:w-80 bg-[#FF9900] hover:bg-[#E68A00] text-white py-4 px-8 rounded-xl font-bold shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-0.5 flex items-center justify-center gap-2 group"
+    className="w-full sm:w-80 bg-[#795548] hover:bg-[#E68A00] text-white py-3.5 px-6 rounded-xl font-bold shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-0.5 flex items-center justify-between group"
   >
-    <ShoppingBag size={20} />
-    <span>Buy on Amazon</span>
+    <div className="flex items-center gap-3">
+<div className="w-10 h-10 bg-white rounded-lg flex items-center justify-center flex-shrink-0">
+    <img
+        src="/amazon.png"
+        alt="Amazon"
+        className="w-7 h-7 object-contain"
+    />
+</div>      <span>Buy on Amazon</span>
+    </div>
     <ArrowRight size={16} className="group-hover:translate-x-1 transition-transform" />
   </a>
 
@@ -251,10 +256,17 @@ function App() {
     href="https://www.flipkart.com/varda-grow-pure-organic-cow-dung-manure/p/itm4cfcf51c6a8cf?pid=SMNHZM4ZGQQCZPWS&_refId=&_appId=CL"
     target="_blank"
     rel="noopener noreferrer"
-    className="w-full sm:w-80 bg-[#2874F0] hover:bg-[#1E5FD8] text-white py-4 px-8 rounded-xl font-bold shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-0.5 flex items-center justify-center gap-2 group"
+    className="w-full sm:w-80 bg-[#795548] hover:bg-[#1E5FD8] text-white py-3.5 px-6 rounded-xl font-bold shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-0.5 flex items-center justify-between group"
   >
-    <ShoppingBag size={20} />
-    <span>Buy on Flipkart</span>
+    <div className="flex items-center gap-3">
+<div className="w-10 h-10 bg-white rounded-lg flex items-center justify-center flex-shrink-0">
+  <img
+    src="/flipkart.png"
+    alt="Flipkart"
+    className="w-9 h-9 object-contain"
+  />
+</div>      <span>Buy on Flipkart</span>
+    </div>
     <ArrowRight size={16} className="group-hover:translate-x-1 transition-transform" />
   </a>
 
@@ -263,13 +275,19 @@ function App() {
     href="https://www.shopsy.in/varda-grow-pure-organic-manure/p/itm659c8dd68642b?pid=QZMHZNECXMFKGZGY"
     target="_blank"
     rel="noopener noreferrer"
-    className="w-full sm:w-80 bg-[#6A1B9A] hover:bg-[#5A1485] text-white py-4 px-8 rounded-xl font-bold shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-0.5 flex items-center justify-center gap-2 group"
+    className="w-full sm:w-80 bg-[#795548] hover:bg-[#274E13] text-white py-3.5 px-6 rounded-xl font-bold shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-0.5 flex items-center justify-between group"
   >
-    <ShoppingBag size={20} />
-    <span>Buy on Shopsy</span>
+    <div className="flex items-center gap-3">
+<div className="w-10 h-10 bg-white rounded-lg flex items-center justify-center flex-shrink-0">
+  <img
+    src="/shopsy.png"
+    alt="Shopsy"
+    className="w-9 h-9 object-contain"
+  />
+</div>      <span>Buy on Shopsy</span>
+    </div>
     <ArrowRight size={16} className="group-hover:translate-x-1 transition-transform" />
   </a>
-  
 </div>
               {/* Security/Trust Footer */}
               <div className="flex items-center justify-center lg:justify-start gap-6 text-xs text-body-gray/80 font-medium">
@@ -302,7 +320,7 @@ function App() {
                 {/* Simulated Tabbed Views for Details */}
                 {activeGalleryTab === 'pack' && (
                   <img 
-                    src={heroProductImg} 
+                    src="/Vardha2.png"
                     alt="Varda Grow 1KG Kraft Pouch Pack" 
                     className="w-full h-auto object-cover rounded-xl animate-fade-in-up duration-300"
                   />
@@ -310,26 +328,43 @@ function App() {
                 {activeGalleryTab === 'details' && (
                   <div className="relative rounded-xl overflow-hidden animate-fade-in-up duration-300">
                     <img 
-                      src={heroProductImg} 
+                      src="/Vardha2.png"
                       alt="Varda Grow Nutrient Breakdown Zoom" 
                       className="w-full h-auto object-cover scale-150 translate-y-8 rounded-xl blur-[0.5px]"
                     />
                     <div className="absolute inset-0 bg-[#274E13]/80 flex flex-col justify-center p-8 text-[#F5F0E6] space-y-3">
-                      <h4 className="font-serif-title text-xl font-bold">Perfect NPK Ratio</h4>
-                      <p className="text-sm leading-relaxed">Naturally rich in Plant-Available Nitrogen (2.4%), Phosphorus (1.8%), Potash (2.1%), plus Trace Minerals from Neem and Mustard Cake infusions.</p>
-                      <div className="grid grid-cols-3 gap-2 pt-3 border-t border-[#F5F0E6]/20 text-center">
-                        <div>
-                          <span className="block text-lg font-bold">Nitrogen</span>
-                          <span className="text-[10px] uppercase opacity-75">Growth</span>
-                        </div>
-                        <div>
-                          <span className="block text-lg font-bold">Phos</span>
-                          <span className="text-[10px] uppercase opacity-75">Roots</span>
-                        </div>
-                        <div>
-                          <span className="block text-lg font-bold">Potash</span>
-                          <span className="text-[10px] uppercase opacity-75">Blooms</span>
-                        </div>
+                      <h4 className="font-serif-title text-xl font-bold">Natural Plant Nutrition</h4>
+<div className="space-y-5">
+  
+  <ul className="space-y-4 text-sm text-[#F5F0E6]/95">
+    <li className="flex items-center gap-2">
+      <Check size={16} className="text-green-300 flex-shrink-0" />
+      Naturally contains Nitrogen, Phosphorus & Potassium
+    </li>
+
+    <li className="flex items-center gap-2">
+      <Check size={16} className="text-green-300 flex-shrink-0" />
+      Rich in organic matter
+    </li>
+
+    <li className="flex items-center gap-2">
+      <Check size={16} className="text-green-300 flex-shrink-0" />
+      Supports root growth
+    </li>
+
+    <li className="flex items-center gap-2">
+      <Check size={16} className="text-green-300 flex-shrink-0" />
+      Encourages lush green leaves
+    </li>
+
+    <li className="flex items-center gap-2">
+      <Check size={16} className="text-green-300 flex-shrink-0" />
+      Promotes flowering & fruiting
+    </li>
+  </ul>
+</div>               
+<div className="grid grid-cols-3 gap-2 pt-3 border-t border-[#F5F0E6]/20 text-center">
+          
                       </div>
                     </div>
                   </div>
@@ -337,14 +372,14 @@ function App() {
                 {activeGalleryTab === 'soil' && (
                   <div className="relative rounded-xl overflow-hidden animate-fade-in-up duration-300">
                     <img 
-                      src={heroProductImg} 
+                      src="/Vardha2.png"
                       alt="Organic Manure Soil Texture Closeup" 
                       className="w-full h-auto object-cover scale-[2] translate-y-12 rounded-xl blur-[1.5px]"
                     />
                     <div className="absolute inset-0 bg-[#3E2723]/90 flex flex-col justify-center p-8 text-[#F5F0E6] space-y-3">
                       <h4 className="font-serif-title text-xl font-bold">Fully Decomposed Structure</h4>
                       <p className="text-sm leading-relaxed">It looks and feels like premium dark chocolate crumbles. Fine screened, earthy smelling, holds 3x its weight in water, and provides long-term microbial health.</p>
-                      <ul className="text-xs space-y-1 text-[#F5F0E6]/90">
+                      <ul className="text-xs space-y-3 text-[#F5F0E6]/90">
                         <li>• Moisture retention up to 60%</li>
                         <li>• Packed with beneficial mycorrhizae</li>
                         <li>• Aerated texture prevents root-rot</li>
