@@ -17,7 +17,10 @@ import {
   Award,
   ChevronDown,
   Clock,
-  Sparkle
+  Sparkle,
+  Youtube,
+  Instagram,
+  Mail
 } from 'lucide-react';
 import heroProductImg from './assets/hero_product.png';
 
@@ -677,15 +680,71 @@ function App() {
                 </li>
                 <li className="flex items-center gap-2">
                   <MessageSquare size={16} className="text-[#F5F0E6]/70 flex-shrink-0" />
-                  <span>Support: contact@vardagrow.com</span>
+                  <span>Support: vardagrow@gmail.com</span>
                 </li>
-                <li className="flex items-center gap-2">
+                                <li className="flex items-center gap-2">
                   <svg className="w-4 h-4 fill-current text-[#F5F0E6]/70 flex-shrink-0" viewBox="0 0 24 24">
                     <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.514 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.724-1.455L0 24zm6.59-4.846c1.6.95 3.18 1.449 4.825 1.451 5.436 0 9.86-4.37 9.864-9.799.002-2.63-1.023-5.101-2.885-6.965C16.528 2.016 14.062.99 11.457.99c-5.43 0-9.853 4.37-9.858 9.8.001 1.95.507 3.82 1.48 5.512L1.93 21.625l5.52-1.442z" />
                   </svg>
-                  <span>WhatsApp order line: +91 98765 43210</span>
+                  <span>WhatsApp order line: +91 74152-81176</span>
                 </li>
               </ul>
+             {/* Social Media Buttons */}
+<div className="pt-2">
+  <h4 className="text-sm font-bold uppercase tracking-wider text-[#F5F0E6]/60 mb-3">
+    Follow Us
+  </h4>
+
+  <div className="flex items-center gap-3">
+
+    {/* WhatsApp */}
+    <a
+      href="https://wa.me/7415281176?text=Hello%20Varda%20Grow%2C%20I%20want%20to%20know%20more%20about%20your%20products."
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="WhatsApp"
+      className="h-10 w-10 rounded-full bg-[#F5F0E6]/10 hover:bg-[#F5F0E6] flex items-center justify-center text-[#F5F0E6] hover:text-[#274E13] transition-colors duration-300"
+    >
+      <svg className="w-5 h-5 fill-current" viewBox="0 0 24 24">
+        <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.514 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.724-1.455L0 24zm6.59-4.846c1.6.95 3.18 1.449 4.825 1.451 5.436 0 9.86-4.37 9.864-9.799.002-2.63-1.023-5.101-2.885-6.965C16.528 2.016 14.062.99 11.457.99c-5.43 0-9.853 4.37-9.858 9.8.001 1.95.507 3.82 1.48 5.512L1.93 21.625l5.52-1.442z" />
+      </svg>
+    </a>
+
+    {/* Instagram */}
+    <a
+      href="https://www.instagram.com/varda.grow?igsi=OWJ2bXc5YW5yem1x"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Instagram"
+      className="h-10 w-10 rounded-full bg-[#F5F0E6]/10 hover:bg-[#F5F0E6] flex items-center justify-center text-[#F5F0E6] hover:text-[#274E13] transition-colors duration-300"
+    >
+      <Instagram size={18} />
+    </a>
+
+    {/* YouTube */}
+    <a
+      href="https://youtube.com/@vardagrow?si=M9BtlmG4k47Mb4eX"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="YouTube"
+      className="h-10 w-10 rounded-full bg-[#F5F0E6]/10 hover:bg-[#F5F0E6] flex items-center justify-center text-[#F5F0E6] hover:text-[#274E13] transition-colors duration-300"
+    >
+      <Youtube size={18} />
+    </a>
+
+    {/* Gmail */}
+    <a
+  href="mailto:vardagrow@gmail.com?subject=Product%20Enquiry&body=Hello%20Varda%20Grow,%0A%0AI%20want%20to%20know%20more%20about%20your%20products."
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Email on Gmail"
+      className="h-10 w-10 rounded-full bg-[#F5F0E6]/10 hover:bg-[#F5F0E6] flex items-center justify-center text-[#F5F0E6] hover:text-[#274E13] transition-colors duration-300"
+    >
+      <Mail size={18} />
+    </a>
+
+  </div>
+</div>
             </div>
 
           </div>
@@ -702,6 +761,61 @@ function App() {
 
         </div>
       </footer>
+
+      {/* Floating Social Buttons */}
+      <div className="fixed right-4 md:right-6 bottom-6 z-40 flex flex-col gap-3">
+       {/* WhatsApp */}
+<a
+  href="https://wa.me/919876543210?text=Hello%20Varda%20Grow%2C%20I%20want%20to%20know%20more%20about%20your%20products."
+  target="_blank"
+  rel="noopener noreferrer"
+  aria-label="WhatsApp"
+  className="h-10 w-10 rounded-full bg-[#F5F0E6]/10 hover:bg-[#F5F0E6] flex items-center justify-center text-[#F5F0E6] hover:text-[#274E13] transition-colors duration-300"
+>
+  <svg className="w-5 h-5 fill-current" viewBox="0 0 24 24">
+    <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.514 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.724-1.455L0 24zm6.59-4.846c1.6.95 3.18 1.449 4.825 1.451 5.436 0 9.86-4.37 9.864-9.799.002-2.63-1.023-5.101-2.885-6.965C16.528 2.016 14.062.99 11.457.99c-5.43 0-9.853 4.37-9.858 9.8.001 1.95.507 3.82 1.48 5.512L1.93 21.625l5.52-1.442z" />
+  </svg>
+</a>
+
+      {/* Instagram */}
+<a
+  href="https://instagram.com/vardagrow"
+  target="_blank"
+  rel="noopener noreferrer"
+  aria-label="Instagram"
+  className="h-10 w-10 rounded-full bg-[#F5F0E6]/10 hover:bg-[#F5F0E6] flex items-center justify-center text-[#F5F0E6] hover:text-[#274E13] transition-colors duration-300"
+>
+  <Instagram size={18} />
+</a>
+
+      {/* YouTube */}
+<a
+  href="https://youtube.com/@vardagrow"
+  target="_blank"
+  rel="noopener noreferrer"
+  aria-label="YouTube"
+  className="h-10 w-10 rounded-full bg-[#F5F0E6]/10 hover:bg-[#F5F0E6] flex items-center justify-center text-[#F5F0E6] hover:text-[#274E13] transition-colors duration-300"
+>
+  <Youtube size={18} />
+</a>
+
+        {/* Gmail */}
+        <a
+          href="https://mail.google.com/mail/?view=cm&fs=1&to=contact@vardagrow.com&su=Product%20Enquiry&body=Hello%20Varda%20Grow%2C%20I%20want%20to%20know%20more."
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Email us on Gmail"
+          className="h-12 w-12 rounded-full bg-white hover:bg-gray-50 shadow-lg hover:shadow-xl flex items-center justify-center transition-all duration-300 transform hover:-translate-y-0.5 border border-gray-200"
+        >
+          <svg className="w-6 h-6" viewBox="0 0 24 24">
+            <path fill="#4285F4" d="M22.548 6.5v11c0 .69-.56 1.25-1.25 1.25h-2.25V9.65l-6.298 4.79-1.25-.95V19.75H4.25c-.69 0-1.25-.56-1.25-1.25v-11" />
+            <path fill="#EA4335" d="M3 6.5l9 6.85L21 6.5" />
+            <path fill="#34A853" d="M21.298 6.5H22.55v11.25c0-.005 0-.005 0 0a1.25 1.25 0 01-1.252 1.25h-1.5V8.6z" />
+            <path fill="#FBBC05" d="M3 8.6v10.15H1.5A1.25 1.25 0 01.25 17.5V6.5z" />
+            <path fill="#C5221F" d="M1.5 6.5h1.5l9 6.85 9-6.85h1.548a1.25 1.25 0 011.202 1.25L12 15l-10.75-7.25A1.25 1.25 0 011.5 6.5z" />
+          </svg>
+        </a>
+      </div>
 
     </div>
   );
