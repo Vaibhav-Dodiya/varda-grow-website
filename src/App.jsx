@@ -703,7 +703,7 @@ function App() {
       target="_blank"
       rel="noopener noreferrer"
       aria-label="WhatsApp"
-      className="h-10 w-10 rounded-full bg-[#F5F0E6]/10 hover:bg-[#F5F0E6] flex items-center justify-center text-[#F5F0E6] hover:text-[#274E13] transition-colors duration-300"
+  className="h-10 w-10 rounded-full bg-[#274E13] hover:bg-[#3A6B1F] flex items-center justify-center text-white hover:text-white shadow-lg transition-all duration-300"
     >
       <svg className="w-5 h-5 fill-current" viewBox="0 0 24 24">
         <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.514 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.724-1.455L0 24zm6.59-4.846c1.6.95 3.18 1.449 4.825 1.451 5.436 0 9.86-4.37 9.864-9.799.002-2.63-1.023-5.101-2.885-6.965C16.528 2.016 14.062.99 11.457.99c-5.43 0-9.853 4.37-9.858 9.8.001 1.95.507 3.82 1.48 5.512L1.93 21.625l5.52-1.442z" />
@@ -738,7 +738,7 @@ function App() {
       target="_blank"
       rel="noopener noreferrer"
       aria-label="Email on Gmail"
-      className="h-10 w-10 rounded-full bg-[#F5F0E6]/10 hover:bg-[#F5F0E6] flex items-center justify-center text-[#F5F0E6] hover:text-[#274E13] transition-colors duration-300"
+  className="h-10 w-10 rounded-full bg-[#274E13] hover:bg-[#3A6B1F] flex items-center justify-center text-white hover:text-white shadow-lg transition-all duration-300"
     >
       <Mail size={18} />
     </a>
@@ -770,7 +770,7 @@ function App() {
   target="_blank"
   rel="noopener noreferrer"
   aria-label="WhatsApp"
-  className="h-10 w-10 rounded-full bg-[#F5F0E6]/10 hover:bg-[#F5F0E6] flex items-center justify-center text-[#F5F0E6] hover:text-[#274E13] transition-colors duration-300"
+  className="h-10 w-10 rounded-full bg-[#274E13] hover:bg-[#1b360d] flex items-center justify-center text-[#F5F0E6] hover:text-[#274E13] transition-colors duration-300"
 >
   <svg className="w-5 h-5 fill-current" viewBox="0 0 24 24">
     <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.514 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.724-1.455L0 24zm6.59-4.846c1.6.95 3.18 1.449 4.825 1.451 5.436 0 9.86-4.37 9.864-9.799.002-2.63-1.023-5.101-2.885-6.965C16.528 2.016 14.062.99 11.457.99c-5.43 0-9.853 4.37-9.858 9.8.001 1.95.507 3.82 1.48 5.512L1.93 21.625l5.52-1.442z" />
@@ -783,7 +783,7 @@ function App() {
   target="_blank"
   rel="noopener noreferrer"
   aria-label="Instagram"
-  className="h-10 w-10 rounded-full bg-[#F5F0E6]/10 hover:bg-[#F5F0E6] flex items-center justify-center text-[#F5F0E6] hover:text-[#274E13] transition-colors duration-300"
+  className="h-10 w-10 rounded-full bg-[#274E13] hover:bg-[#1b360d] flex items-center justify-center text-[#F5F0E6] hover:text-[#274E13] transition-colors duration-300"
 >
   <Instagram size={18} />
 </a>
@@ -794,7 +794,7 @@ function App() {
   target="_blank"
   rel="noopener noreferrer"
   aria-label="YouTube"
-  className="h-10 w-10 rounded-full bg-[#F5F0E6]/10 hover:bg-[#F5F0E6] flex items-center justify-center text-[#F5F0E6] hover:text-[#274E13] transition-colors duration-300"
+  className="h-10 w-10 rounded-full bg-[#274E13] hover:bg-[#1b360d] flex items-center justify-center text-[#F5F0E6] hover:text-[#274E13] transition-colors duration-300"
 >
   <Youtube size={18} />
 </a>
@@ -805,7 +805,7 @@ function App() {
           target="_blank"
           rel="noopener noreferrer"
           aria-label="Email us on Gmail"
-          className="h-12 w-12 rounded-full bg-white hover:bg-gray-50 shadow-lg hover:shadow-xl flex items-center justify-center transition-all duration-300 transform hover:-translate-y-0.5 border border-gray-200"
+        className="h-12 w-12 rounded-full bg-white hover:bg-gray-50 shadow-lg hover:shadow-xl flex items-center justify-center transition-all duration-300 transform hover:-translate-y-0.5 border border-gray-200"
         >
           <svg className="w-6 h-6" viewBox="0 0 24 24">
             <path fill="#4285F4" d="M22.548 6.5v11c0 .69-.56 1.25-1.25 1.25h-2.25V9.65l-6.298 4.79-1.25-.95V19.75H4.25c-.69 0-1.25-.56-1.25-1.25v-11" />
