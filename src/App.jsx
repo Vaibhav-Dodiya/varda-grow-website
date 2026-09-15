@@ -28,11 +28,11 @@ function App() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [activeGalleryTab, setActiveGalleryTab] = useState('pack'); // 'pack', 'details', 'soil'
   
-  // Plant Clinic Form State
-  const [clinicName, setClinicName] = useState('');
-  const [clinicPhone, setClinicPhone] = useState('');
-  const [clinicPlantType, setClinicPlantType] = useState('Indoor Foliage');
-  const [clinicProblem, setClinicProblem] = useState('');
+  // // Plant Clinic Form State
+  // const [clinicName, setClinicName] = useState('');
+  // const [clinicPhone, setClinicPhone] = useState('');
+  // const [clinicPlantType, setClinicPlantType] = useState('Indoor Foliage');
+  // const [clinicProblem, setClinicProblem] = useState('');
   
   // FAQ Accordion State
   const [openFaq, setOpenFaq] = useState(null);
@@ -113,13 +113,12 @@ function App() {
 
             {/* Desktop Navigation */}
             <div className="hidden md:flex items-center space-x-8">
-              <button onClick={() => scrollToSection('shop')} className="text-sm font-semibold hover:text-[#274E13] transition-colors cursor-pointer">Shop</button>
+              <button onClick={() => scrollToSection('buy-options')} className="text-sm font-semibold hover:text-[#274E13] transition-colors cursor-pointer">Shop</button>
               <button onClick={() => scrollToSection('why-choose')} className="text-sm font-semibold hover:text-[#274E13] transition-colors cursor-pointer">Why Varda</button>
-              <button onClick={() => scrollToSection('clinic')} className="text-sm font-semibold hover:text-[#274E13] transition-colors cursor-pointer">Plant Clinic</button>
               <button onClick={() => scrollToSection('faq')} className="text-sm font-semibold hover:text-[#274E13] transition-colors cursor-pointer">FAQ</button>
               
               <button 
-                onClick={() => scrollToSection('shop')}
+                onClick={() => scrollToSection('buy-options')}
                 className="bg-[#274E13] hover:bg-[#1b360d] text-[#F5F0E6] px-5 py-2.5 rounded-full text-sm font-semibold tracking-wide shadow-md hover:shadow-lg transition-all duration-300 cursor-pointer flex items-center gap-1.5"
               >
                 <ShoppingBag size={16} />
@@ -143,13 +142,12 @@ function App() {
         {/* Mobile Menu (Animated slide down) */}
         <div className={`md:hidden bg-[#F5F0E6] border-b border-[#E5DFD3] transition-all duration-300 overflow-hidden ${isMenuOpen ? 'max-h-80 opacity-100' : 'max-h-0 opacity-0'}`}>
           <div className="px-2 pt-2 pb-4 space-y-1 sm:px-3">
-            <button onClick={() => scrollToSection('shop')} className="block w-full text-left px-3 py-2 text-base font-medium hover:bg-[#ECE6D9] rounded-md">Shop</button>
+            <button onClick={() => scrollToSection('buy-options')} className="block w-full text-left px-3 py-2 text-base font-medium hover:bg-[#ECE6D9] rounded-md">Shop</button>
             <button onClick={() => scrollToSection('why-choose')} className="block w-full text-left px-3 py-2 text-base font-medium hover:bg-[#ECE6D9] rounded-md">Why Varda</button>
-            <button onClick={() => scrollToSection('clinic')} className="block w-full text-left px-3 py-2 text-base font-medium hover:bg-[#ECE6D9] rounded-md">Plant Clinic</button>
             <button onClick={() => scrollToSection('faq')} className="block w-full text-left px-3 py-2 text-base font-medium hover:bg-[#ECE6D9] rounded-md">FAQ</button>
             <div className="pt-2 px-3">
               <button 
-                onClick={() => scrollToSection('shop')}
+                onClick={() => scrollToSection('buy-options')}
                 className="w-full bg-[#274E13] hover:bg-[#1b360d] text-[#F5F0E6] py-3 rounded-xl font-semibold shadow-md flex items-center justify-center gap-2"
               >
                 <ShoppingBag size={18} />
@@ -234,7 +232,7 @@ function App() {
                 </div>
               </div>
 
-       <div id="buy-options" className="flex flex-col items-center lg:items-start gap-4">
+       <div id="buy-options" className="scroll-mt-36 flex flex-col items-center lg:items-start gap-4">
   {/* Amazon */}
   <a
     href="https://www.amazon.in/gp/product/B0H67NNR71/ref=cx_skuctr_share_ls_srb?smid=AQAVR923NGLZK&tag=ShopReferral_af19de12-4941-4bdb-a94b-d4a6bcde4c9d"
@@ -664,9 +662,9 @@ function App() {
             <div className="md:col-span-3 space-y-4">
               <h4 className="text-sm font-bold uppercase tracking-wider text-[#F5F0E6]/60">Quick Links</h4>
               <ul className="space-y-2 text-xs font-semibold">
-                <li><button onClick={() => scrollToSection('shop')} className="hover:text-white transition-colors cursor-pointer">Shop 1KG Pack</button></li>
+                <li><button onClick={() => scrollToSection('buy-options')} className="hover:text-white transition-colors cursor-pointer">Shop 1KG Pack</button></li>
                 <li><button onClick={() => scrollToSection('why-choose')} className="hover:text-white transition-colors cursor-pointer">Why Choose Us</button></li>
-                <li><button onClick={() => scrollToSection('clinic')} className="hover:text-white transition-colors cursor-pointer">Plant Clinic Consultation</button></li>
+                {/* <li><button onClick={() => scrollToSection('clinic')} className="hover:text-white transition-colors cursor-pointer">Plant Clinic Consultation</button></li> */}
               </ul>
             </div>
 
